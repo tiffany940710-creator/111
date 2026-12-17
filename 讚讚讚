@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>備課工具箱 | 華語教學入口</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Noto Sans TC', sans-serif;
+      background-color: #f4f5f7;
+      color: #1c1f24;
+    }
+    .entry-card {
+      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+    }
+    .entry-card:hover {
+      transform: translateY(-3px);
+      border-color: #4f46e5;
+      box-shadow: 0 10px 24px -12px rgba(79, 70, 229, 0.25);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- 頁首：改用教學現場情境敘事 -->
+  <header class="bg-white border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-6 py-10">
+      <p class="text-xs font-semibold tracking-widest text-indigo-600 uppercase mb-2">
+        TCFL LESSON PREP • 8+ APPS
+      </p>
+      <h1 class="text-3xl md:text-4xl font-bold text-slate-900">
+        華語備課工具箱
+      </h1>
+      <p class="mt-3 text-slate-600 text-sm md:text-base max-w-2xl leading-relaxed">
+        備課時不用再四處翻找檔案。這裡收錄了 8 個獨立小工具：網頁版放在 GitHub Pages，Python 版放在 Streamlit Cloud，點開就能直接動手備課。
+      </p>
+    </div>
+  </header>
+
+  <!-- 主區 -->
+  <main class="max-w-6xl mx-auto px-6 py-9 flex-1 w-full space-y-11">
+
+    <!-- 基礎 5 項 -->
+    <section aria-labelledby="title-basic">
+      <div class="mb-5">
+        <h2 id="title-basic" class="text-xl font-bold text-slate-900">
+          課堂必備五件套
+        </h2>
+        <p class="text-xs text-slate-500 mt-1">
+          從詞彙、語法、看圖理解、詞彙分級到雙人互動，把最耗時的備課環節先撐起來。
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+
+        <!-- 1 -->
+        <article class="entry-card bg-white rounded-xl border border-slate-200 p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-xs text-slate-400 mb-2">
+              <span class="text-indigo-600 font-semibold">必備 01</span>
+              <span>GitHub Pages</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">生詞簡報製作提示詞生成器</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+              挑好這課要教的詞彙與學生程度，就能把簡報提示詞拼出來，省去從零發想例句與重點的力氣。
+            </p>
+          </div>
+          <div class="pt-3 border-t border-slate-100 text-right">
+            <a href="https://YOUR_USERNAME.github.io/vocab-slide-prompt/" target="_blank" rel="noopener noreferrer"
+               class="text-sm font-semibold text-indigo-600 hover:text-indigo-800">
+              打開工具 →
+            </a>
+          </div>
+        </article>
+
+        <!-- 2 -->
+        <article class="entry-card bg-white rounded-xl border border-slate-200 p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-xs text-slate-400 mb-2">
+              <span class="text-indigo-600 font-semibold">必備 02</span>
+              <span>GitHub Pages</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">語法點簡報製作提示詞生成器</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+              遇到難懂的句型別硬塞規則，先用它整理出教學脈絡與簡報提示詞，讓講解更有層次。
+            </p>
+          </div>
+          <div class="pt-3 border-t border-slate-100 text-right">
+            <a href="https://YOUR_USERNAME.github.io/grammar-slide-prompt/" target="_blank" rel="noopener noreferrer"
+               class="text-sm font-semibold text-indigo-600 hover
